@@ -10,7 +10,7 @@ A collection of three distinct machine learning projects focusing on financial a
 ## Projects Overview
 
 ### 1. S&P 500 Stock Analysis
-- **File**: `dataset1_notebook1.py`
+- **File**: `notebooks/DataSphere_Dataset1.ipynb`
 - **Dataset**: [S&P 500 Stocks Dataset](https://www.kaggle.com/datasets/andrewmvd/sp-500-stocks?select=sp500_companies.csv)
 - **Description**: Implementation of Lasso and Elastic Net regression models for stock return prediction
 - **Key Features**:
@@ -19,7 +19,7 @@ A collection of three distinct machine learning projects focusing on financial a
   - Lasso and Elastic Net Regression
 
 ### 2. Brain Tumor MRI Classification
-- **File**: `dataset2_notebook2.py`
+- **File**: `notebooks/DataSphere_Dataset2.ipynb`
 - **Dataset**: [Brain Tumor MRI Dataset](https://www.kaggle.com/datasets/masoudnickparvar/brain-tumor-mri-dataset/data)
 - **Description**: Classification of brain tumors using SVM and Random Forest models
 - **Key Features**:
@@ -28,7 +28,7 @@ A collection of three distinct machine learning projects focusing on financial a
   - SVM and Random Forest Classification
 
 ### 3. Energy Consumption Clustering
-- **File**: `dataset3_notebook3.py`
+- **File**: `notebooks/DataSphere_Dataset3.ipynb`
 - **Dataset**: [Energy Consumption Dataset](https://www.kaggle.com/datasets/whisperingkahuna/energy-consumption-dataset-by-our-world-in-data)
 - **Description**: Analysis of global energy consumption patterns using clustering techniques
 - **Key Features**:
